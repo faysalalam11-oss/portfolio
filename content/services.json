@@ -1,0 +1,46 @@
+{
+  "title": "What you can hire me for",
+  "intro": "",
+  "items": [
+    {
+      "title": "Excel Data Entry",
+      "description": "Accurate entry from PDFs, scans, images and web pages into clean Excel sheets.",
+      "price": "From $[00]"
+    },
+    {
+      "title": "Data Cleaning",
+      "description": "Duplicates, blanks, wrong formats and mixed-up columns fixed so your data is ready to use.",
+      "price": "From $[00]"
+    },
+    {
+      "title": "Data Processing",
+      "description": "Sorting, merging, splitting and restructuring large sheets into the layout you need.",
+      "price": "From $[00]"
+    },
+    {
+      "title": "Data Analytics",
+      "description": "Pivot tables and summaries that answer your questions about sales, costs or customers.",
+      "price": "From $[00]"
+    },
+    {
+      "title": "Data Visualization",
+      "description": "Charts and dashboards that make your numbers easy to read at a glance.",
+      "price": "From $[00]"
+    },
+    {
+      "title": "Excel Formula Edit and Fix",
+      "description": "I fix broken formulas or write new ones for your sheet, and explain what changed.",
+      "price": "From $[00]"
+    },
+    {
+      "title": "Web Research",
+      "description": "Finding, checking and organizing the information you need into a sheet or document.",
+      "price": "From $[00]"
+    },
+    {
+      "title": "Web Design and Development",
+      "description": "Clean, fast websites that work on phones and are built to your brief.",
+      "price": "From $[00]"
+    }
+  ]
+}

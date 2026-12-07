@@ -1,0 +1,20 @@
+{
+  "title": "Send me your brief.",
+  "text": "Tell me what you need, your deadline and your budget. I reply with a quote [within 24 hours].",
+  "email": "[you@example.com]",
+  "whatsapp": "",
+  "links": [
+    {
+      "label": "Upwork",
+      "url": "[your profile link]"
+    },
+    {
+      "label": "Fiverr",
+      "url": "[your profile link]"
+    },
+    {
+      "label": "Freelancer",
+      "url": "[your profile link]"
+    }
+  ]
+}

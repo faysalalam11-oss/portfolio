@@ -1,0 +1,30 @@
+{
+  "title": "Selected work",
+  "intro": "Three projects that show the kind of work you can order from me.",
+  "projects": [
+    {
+      "title": "[Project name]",
+      "meta": "[Client type] / [Year]",
+      "description": "[One sentence on the client's problem and what you delivered.]",
+      "result": "Result: [a number or outcome the client got]",
+      "image": "",
+      "link": ""
+    },
+    {
+      "title": "[Project name]",
+      "meta": "[Client type] / [Year]",
+      "description": "[One sentence on the client's problem and what you delivered.]",
+      "result": "Result: [a number or outcome the client got]",
+      "image": "",
+      "link": ""
+    },
+    {
+      "title": "[Project name]",
+      "meta": "[Client type] / [Year]",
+      "description": "[One sentence on the client's problem and what you delivered.]",
+      "result": "Result: [a number or outcome the client got]",
+      "image": "",
+      "link": ""
+    }
+  ]
+}

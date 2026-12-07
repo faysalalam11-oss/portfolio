@@ -1,0 +1,19 @@
+{
+  "title": "About me",
+  "text": "[Write 2 to 3 sentences about yourself: your experience, the kind of clients you work with and why they come back.]",
+  "photo": "",
+  "highlights": [
+    {
+      "value": "[00]+",
+      "label": "Projects delivered"
+    },
+    {
+      "value": "[0] years",
+      "label": "Experience"
+    },
+    {
+      "value": "[00]",
+      "label": "Happy clients"
+    }
+  ]
+}

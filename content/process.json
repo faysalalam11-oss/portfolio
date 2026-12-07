@@ -1,0 +1,21 @@
+{
+  "title": "How an order runs",
+  "steps": [
+    {
+      "title": "Brief",
+      "text": "You send the goal, the deadline and any reference files."
+    },
+    {
+      "title": "Quote",
+      "text": "I reply with a fixed price and a delivery date before any work starts."
+    },
+    {
+      "title": "First draft",
+      "text": "You get a first draft by [day 2] and tell me what to change."
+    },
+    {
+      "title": "Delivery",
+      "text": "Final files and source files, after [2] rounds of revisions."
+    }
+  ]
+}

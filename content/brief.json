@@ -1,0 +1,31 @@
+{
+  "title": "Project brief",
+  "status": "[Available now]",
+  "rows": [
+    {
+      "label": "Role",
+      "value": "Excel, data and web"
+    },
+    {
+      "label": "Delivery",
+      "value": "[3 to 7 days]"
+    },
+    {
+      "label": "Revisions",
+      "value": "[2 rounds included]"
+    },
+    {
+      "label": "Reply time",
+      "value": "[Within 24 hours]"
+    },
+    {
+      "label": "Working hours",
+      "value": "[Hours and timezone]"
+    },
+    {
+      "label": "Starting at",
+      "value": "[$00 per project]"
+    }
+  ],
+  "buttonText": "Start this brief"
+}

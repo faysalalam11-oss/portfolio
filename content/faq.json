@@ -1,0 +1,21 @@
+{
+  "title": "Questions before you order",
+  "items": [
+    {
+      "question": "How do I place an order?",
+      "answer": "Send me a short brief with your goal, deadline and budget. I reply with a fixed quote before any work starts."
+    },
+    {
+      "question": "How long does a project take?",
+      "answer": "[Write your usual delivery time, for example 3 to 7 days for most projects.]"
+    },
+    {
+      "question": "Do you offer revisions?",
+      "answer": "[Write how many revision rounds are included.]"
+    },
+    {
+      "question": "How do I pay?",
+      "answer": "[Write your payment terms, for example through Upwork or Fiverr milestones.]"
+    }
+  ]
+}

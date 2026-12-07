@@ -1,0 +1,206 @@
+# This file builds the editing menu. Change only the "repo" line below, once.
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/YOUR-REPOSITORY-NAME
+  branch: main
+
+media_folder: uploads
+public_folder: /uploads
+
+collections:
+  - name: site
+    label: Your website
+    label_singular: Section
+    description: Pick a section on the left, change it, then press Save.
+    files:
+      - name: general
+        label: "1. Basics and look · নাম, রং, সেটিংস"
+        file: content/general.json
+        fields:
+          - { label: Your name, name: name, widget: string, hint: "Shown at the top left of the site." }
+          - { label: Top button text, name: cta, widget: string, required: false, hint: "The dark button in the top bar. Leave empty to hide it." }
+          - { label: Main color, name: accent, widget: color, enableAlpha: false, allowInput: true, default: "#1F4FE0", hint: "Buttons, highlights and the contact box use this color." }
+          - label: Light or dark
+            name: theme
+            widget: select
+            default: auto
+            options:
+              - { label: "Follow the visitor's device", value: auto }
+              - { label: Always light, value: light }
+              - { label: Always dark, value: dark }
+          - { label: Browser tab title, name: seoTitle, widget: string, hint: "Also the title people see in Google." }
+          - { label: Short description for Google, name: seoDescription, widget: text }
+          - { label: Footer text, name: footer, widget: string, hint: "{year} is replaced by the current year." }
+          - label: Show or hide sections
+            name: show
+            widget: object
+            collapsed: false
+            fields:
+              - { label: About me, name: about, widget: boolean, default: true }
+              - { label: Project brief card (top section), name: brief, widget: boolean, default: true }
+              - { label: Selected work, name: work, widget: boolean, default: true }
+              - { label: Services and prices, name: services, widget: boolean, default: true }
+              - { label: How an order runs, name: process, widget: boolean, default: true }
+              - { label: Client reviews, name: reviews, widget: boolean, default: false }
+              - { label: Questions and answers, name: faq, widget: boolean, default: false }
+              - { label: Tools and skills, name: tools, widget: boolean, default: true }
+              - { label: Contact, name: contact, widget: boolean, default: true }
+
+      - name: hero
+        label: "2. Top section · উপরের অংশ"
+        file: content/hero.json
+        fields:
+          - { label: Your photo, name: photo, widget: image, required: false, hint: "Optional. A square photo of your face works best." }
+          - { label: Small line above the headline, name: eyebrow, widget: string, required: false }
+          - { label: Headline, name: headline, widget: text }
+          - { label: Introduction, name: intro, widget: text }
+          - { label: First button text, name: primaryText, widget: string, required: false, hint: "Goes to the contact box." }
+          - { label: Second button text, name: secondaryText, widget: string, required: false, hint: "Goes to your work or services." }
+
+      - name: about
+        label: "3. About me · আমার সম্পর্কে"
+        file: content/about.json
+        fields:
+          - { label: Section title, name: title, widget: string }
+          - { label: About text, name: text, widget: text }
+          - { label: Photo, name: photo, widget: image, required: false }
+          - label: Highlights
+            label_singular: Highlight
+            name: highlights
+            widget: list
+            required: false
+            summary: "{{fields.value}} {{fields.label}}"
+            hint: "Short facts shown as big numbers. Add only true numbers."
+            fields:
+              - { label: Number, name: value, widget: string }
+              - { label: What it means, name: label, widget: string }
+
+      - name: brief
+        label: "4. Project brief card · ব্রিফ কার্ড"
+        file: content/brief.json
+        fields:
+          - { label: Card title, name: title, widget: string }
+          - { label: Availability, name: status, widget: string, required: false, hint: "For example: Available now, or Booked until 20 Jan." }
+          - label: Rows
+            label_singular: Row
+            name: rows
+            widget: list
+            required: false
+            summary: "{{fields.label}}: {{fields.value}}"
+            fields:
+              - { label: Label, name: label, widget: string }
+              - { label: Value, name: value, widget: string }
+          - { label: Button text, name: buttonText, widget: string, required: false }
+
+      - name: work
+        label: "5. Selected work · আপনার কাজ"
+        file: content/work.json
+        fields:
+          - { label: Section title, name: title, widget: string }
+          - { label: Short intro, name: intro, widget: text, required: false }
+          - label: Projects
+            label_singular: Project
+            name: projects
+            widget: list
+            required: false
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Screenshot or picture, name: image, widget: image, required: false, hint: "Wide pictures look best." }
+              - { label: Project name, name: title, widget: string }
+              - { label: Small line (client type and year), name: meta, widget: string, required: false }
+              - { label: What you did, name: description, widget: text, required: false }
+              - { label: Result, name: result, widget: string, required: false }
+              - { label: Link to the project, name: link, widget: string, required: false, hint: "A website address. Leave empty if there is none." }
+
+      - name: services
+        label: "6. Services and prices · সার্ভিস ও দাম"
+        file: content/services.json
+        fields:
+          - { label: Section title, name: title, widget: string }
+          - { label: Short intro, name: intro, widget: text, required: false }
+          - label: Services
+            label_singular: Service
+            name: items
+            widget: list
+            required: false
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Service name, name: title, widget: string }
+              - { label: What the client gets, name: description, widget: text, required: false }
+              - { label: Price, name: price, widget: string, required: false, hint: "For example: From $10" }
+
+      - name: process
+        label: "7. How an order runs · কাজের ধাপ"
+        file: content/process.json
+        fields:
+          - { label: Section title, name: title, widget: string }
+          - label: Steps
+            label_singular: Step
+            name: steps
+            widget: list
+            required: false
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Step name, name: title, widget: string }
+              - { label: Explanation, name: text, widget: text, required: false }
+
+      - name: reviews
+        label: "8. Client reviews · ক্লায়েন্টের রিভিউ"
+        file: content/reviews.json
+        fields:
+          - { label: Section title, name: title, widget: string, hint: "Add only real reviews from real clients. Then turn the section on in Basics and look." }
+          - label: Reviews
+            label_singular: Review
+            name: items
+            widget: list
+            required: false
+            summary: "{{fields.name}}"
+            fields:
+              - { label: What the client wrote, name: quote, widget: text }
+              - { label: Client name, name: name, widget: string, required: false }
+              - { label: Where from, name: from, widget: string, required: false, hint: "For example: Upwork, 2026" }
+
+      - name: faq
+        label: "9. Questions and answers · প্রশ্ন ও উত্তর"
+        file: content/faq.json
+        fields:
+          - { label: Section title, name: title, widget: string, hint: "Turn the section on in Basics and look when your answers are ready." }
+          - label: Questions
+            label_singular: Question
+            name: items
+            widget: list
+            required: false
+            summary: "{{fields.question}}"
+            fields:
+              - { label: Question, name: question, widget: string }
+              - { label: Answer, name: answer, widget: text }
+
+      - name: tools
+        label: "10. Tools and skills · টুলস"
+        file: content/tools.json
+        fields:
+          - { label: Section title, name: title, widget: string }
+          - label: Tools
+            label_singular: Tool
+            name: items
+            widget: list
+            required: false
+            field: { label: Tool or skill, name: tool, widget: string }
+
+      - name: contact
+        label: "11. Contact · যোগাযোগ"
+        file: content/contact.json
+        fields:
+          - { label: Heading, name: title, widget: string }
+          - { label: Text under the heading, name: text, widget: text, required: false }
+          - { label: Email address, name: email, widget: string, required: false }
+          - { label: WhatsApp number, name: whatsapp, widget: string, required: false, hint: "With country code, for example +8801XXXXXXXXX. Leave empty to hide." }
+          - label: Profile links
+            label_singular: Link
+            name: links
+            widget: list
+            required: false
+            summary: "{{fields.label}}"
+            fields:
+              - { label: Name, name: label, widget: string, hint: "For example: Upwork" }
+              - { label: Address, name: url, widget: string, hint: "Paste the full profile link." }

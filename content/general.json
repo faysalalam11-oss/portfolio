@@ -1,0 +1,20 @@
+{
+  "name": "[Your Name]",
+  "cta": "Hire me",
+  "accent": "#1F4FE0",
+  "theme": "auto",
+  "seoTitle": "[Your Name] | Excel, Data and Web Freelancer",
+  "seoDescription": "Freelance Excel data entry, data cleaning, analytics, dashboards, formula fixes, web research and web design.",
+  "footer": "© {year} [Your Name]",
+  "show": {
+    "about": true,
+    "brief": true,
+    "work": true,
+    "services": true,
+    "process": true,
+    "reviews": false,
+    "faq": false,
+    "tools": true,
+    "contact": true
+  }
+}
