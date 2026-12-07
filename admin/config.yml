@@ -1,7 +1,7 @@
 # This file builds the editing menu. Change only the "repo" line below, once.
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/YOUR-REPOSITORY-NAME
+  repo: faysalalam11-oss/portfolio
   branch: main
 
 media_folder: uploads
