@@ -1,11 +1,11 @@
 {
-  "name": "[Your Name]",
+  "name": "Md.Faysal Alam",
   "cta": "Hire me",
-  "accent": "#1F4FE0",
+  "accent": "#1f96e0",
   "theme": "auto",
   "seoTitle": "[Your Name] | Excel, Data and Web Freelancer",
-  "seoDescription": "Freelance Excel data entry, data cleaning, analytics, dashboards, formula fixes, web research and web design.",
-  "footer": "© {year} [Your Name]",
+  "seoDescription": "Freelance Excel data entry, data cleaning, analytics, dashboards, formula fixes, web research and web design, web development",
+  "footer": "© Md. Faysal Alam",
   "show": {
     "about": true,
     "brief": true,
