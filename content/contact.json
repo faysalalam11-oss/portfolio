@@ -1,20 +1,20 @@
 {
   "title": "Send me your brief.",
   "text": "Tell me what you need, your deadline and your budget. I reply with a quote [within 24 hours].",
-  "email": "[you@example.com]",
-  "whatsapp": "",
+  "email": "faysalalam11@gmail.com",
+  "whatsapp": "01776105088",
   "links": [
     {
       "label": "Upwork",
-      "url": "[your profile link]"
+      "url": "--"
     },
     {
       "label": "Fiverr",
-      "url": "[your profile link]"
+      "url": "https://www.fiverr.com/faysalalam587"
     },
     {
       "label": "Freelancer",
-      "url": "[your profile link]"
+      "url": "https://www.freelancer.com/u/faysalAP"
     }
   ]
 }
