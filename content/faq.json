@@ -7,15 +7,15 @@
     },
     {
       "question": "How long does a project take?",
-      "answer": "[Write your usual delivery time, for example 3 to 7 days for most projects.]"
+      "answer": "Project Type,Scope of Work,Estimated Time\n\nLanding Page,\"Single-page responsive design, clean UI/UX, and basic animations.\",2 – 4 Days\nBusiness / Portfolio Website,\"4–6 custom pages, mobile-friendly layout, contact forms, and basic SEO setup.\",1 – 2 Weeks\nE-Commerce Website,\"Full online store setup, product pages, cart/checkout, and payment gateway integration.\",2 – 4 Weeks\nWebsite Redesign / Bug Fixing,\"UI improvements, speed optimization, or fixing responsiveness issues.\",1 – 3 Days\n\nData Cleaning & Formatting\tRemoving duplicates, structuring raw data, and conditional formatting.\t1 – 2 Days\nCustom Formulas & Functions\tComplex formulas (XLOOKUP, INDEX-MATCH, nested IFs) and error troubleshooting.\t1 – 2 Days\nInteractive Dashboards\tPivot tables, dynamic charts, slicers, and automated KPI tracking.\t3 – 5 Days\nAutomated Templates / Macros\tFinancial models, inventory trackers, or VBA automation for repetitive tasks.\t4 – 7 Days"
     },
     {
       "question": "Do you offer revisions?",
-      "answer": "[Write how many revision rounds are included.]"
+      "answer": " I provide 3 rounds of revisions for all Web Design and Excel projects. Whether it's adjusting the website layout, colors, or tweaking an Excel formula and dashboard design, I'll refine the work based on your feedback before final delivery.\""
     },
     {
       "question": "How do I pay?",
-      "answer": "[Write your payment terms, for example through Upwork or Fiverr milestones.]"
+      "answer": "I accept bank transfer, bKash/Nagad (for local projects), and Wise/Payoneer or platform payments for international clients. Usually, work begins after an initial deposit, with the balance due upon completion"
     }
   ]
 }
