@@ -17,6 +17,14 @@
       "description": "Support 24/7",
       "result": "Fully Automation Union Porishod",
       "link": "https://unionporishod.pythonanywhere.com/"
+    },
+    {
+      "image": "/uploads/excel_dashboard.png",
+      "title": "Excel Dashboard",
+      "meta": "",
+      "description": "",
+      "result": "",
+      "link": ""
     }
   ]
 }
