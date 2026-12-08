@@ -1,14 +1,14 @@
 {
   "title": "Project brief",
-  "status": "[Available now]",
+  "status": "Available now",
   "rows": [
     {
       "label": "Role",
-      "value": "Excel, data and web"
+      "value": "Excel, data and Web Design and Development"
     },
     {
       "label": "Delivery",
-      "value": "[3 to 7 days]"
+      "value": "[07 to 60 days]"
     },
     {
       "label": "Revisions",
@@ -24,7 +24,7 @@
     },
     {
       "label": "Starting at",
-      "value": "[$00 per project]"
+      "value": "As per projects Requerments"
     }
   ],
   "buttonText": "Start this brief"
