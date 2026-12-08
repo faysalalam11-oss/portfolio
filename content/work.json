@@ -1,30 +1,22 @@
 {
-  "title": "Selected work",
-  "intro": "Three projects that show the kind of work you can order from me.",
+  "title": "Web Design",
+  "intro": "A complete web-based solution for secondary schools, combining a public school website with a full management system. It covers online admissions, student and teacher records, digital attendance with SMS alerts, exam entry and results, customizable marksheets and certificates, fee collection with receipts and accounts, ID cards, and separate logins for students, parents and teachers. Fully bilingual (Bangla and English) and mobile-friendly.\n\nBuilt with Django, with SQLite or PostgreSQL as the database.",
   "projects": [
     {
-      "title": "[Project name]",
-      "meta": "[Client type] / [Year]",
-      "description": "[One sentence on the client's problem and what you delivered.]",
-      "result": "Result: [a number or outcome the client got]",
-      "image": "",
-      "link": ""
+      "image": "/uploads/sch_overview.jpg",
+      "title": "School Management Systemme",
+      "meta": "[School] / [2026]",
+      "description": "Support 24/7",
+      "result": "Delivered a working, free-to-run Bengali web app that replaces paper-based certificate requests with online applications and QR-verifiable certificates.",
+      "link": "https://schoolmanagebd.pythonanywhere.com/"
     },
     {
-      "title": "[Project name]",
-      "meta": "[Client type] / [Year]",
-      "description": "[One sentence on the client's problem and what you delivered.]",
-      "result": "Result: [a number or outcome the client got]",
-      "image": "",
-      "link": ""
-    },
-    {
-      "title": "[Project name]",
-      "meta": "[Client type] / [Year]",
-      "description": "[One sentence on the client's problem and what you delivered.]",
-      "result": "Result: [a number or outcome the client got]",
-      "image": "",
-      "link": ""
+      "image": "/uploads/union_overview.png",
+      "title": "Union Porishod Management Systemme",
+      "meta": "Union / 2026",
+      "description": "Support 24/7",
+      "result": "Fully Automation Union Porishod",
+      "link": "https://unionporishod.pythonanywhere.com/"
     }
   ]
 }
